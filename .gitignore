@@ -1,0 +1,12 @@
+## .NET
+bin/
+obj/
+*.user
+*.suo
+.vs/
+*.cache
+*.log
+
+## OS
+.DS_Store
+Thumbs.db
