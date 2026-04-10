@@ -1,8 +1,8 @@
-# 📦 Inventory Management System
+Inventory Management System
 
 A CLI-based Inventory Management System built with **C# (.NET 8)** using Object-Oriented Programming principles.
 
-## 🚀 Features
+ Features
 
 | Feature | Description |
 |---|---|
@@ -19,7 +19,7 @@ A CLI-based Inventory Management System built with **C# (.NET 8)** using Object-
 | ✅ Low Stock Report | Identify products at or below threshold |
 | ✅ Inventory Value | Compute total value of all stock |
 
-## 🏗️ Project Structure
+Project Structure
 
 ```
 InventoryManagementSystem/
@@ -38,7 +38,7 @@ InventoryManagementSystem/
 └── InventoryManagementSystem.csproj
 ```
 
-## 🧱 OOP Concepts Used
+ OOP Concepts Used
 
 - **Classes & Objects** — All entities modeled as classes
 - **Encapsulation** — Private backing fields with public properties
@@ -55,19 +55,13 @@ InventoryManagementSystem/
 | Admin | `admin`  | `admin123` |
 | Staff | `staff`  | `staff123` |
 
-## ▶️ How to Run
+ How to Run
 
 ### Prerequisites
 - [.NET 8 SDK](https://dotnet.microsoft.com/download)
 
-### Steps
-```bash
-git clone https://github.com/YOUR_USERNAME/InventoryManagementSystem.git
-cd InventoryManagementSystem
-dotnet run
-```
 
-## 📋 Sample Data
+## Sample Data
 
 On startup, the system seeds the following demo data:
 
@@ -75,7 +69,7 @@ On startup, the system seeds the following demo data:
 **Suppliers:** TechCorp, OfficeWorld, FreshGoods  
 **Products:** USB-C Cable, Wireless Mouse, Ballpen, Bond Paper, Mineral Water
 
-## 📚 Technologies
+##  Technologies
 
 - Language: **C# 12**
 - Framework: **.NET 8**
@@ -83,4 +77,4 @@ On startup, the system seeds the following demo data:
 - UI: **Console (CLI)**
 
 ---
-*Submitted for Object-Oriented Programming Course*
+
